@@ -1,0 +1,743 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WhiteLedgers — Your Books. Closed by Morning.</title>
+  <meta name="description" content="AI-augmented, CA-led white-label bookkeeping for US CPA firms, UK accounting practices and Dubai (UAE) businesses. 95% categorisation accuracy, 3-business-day turnaround, 10-point QC. Pilot on one client file — you decide the fee.">
+  <meta property="og:title" content="WhiteLedgers — Your Books. Closed by Morning.">
+  <meta property="og:description" content="The silent back office for US CPA firms, UK practices and UAE businesses. One client file. Two weeks. You set the fee. No contract.">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="./css/style.css">
+  <script type="module" src="./js/app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <!-- ═══════════ NAV ═══════════ -->
+  <header class="nav" id="nav">
+    <div class="nav-inner">
+      <a class="wordmark" href="#top" aria-label="WhiteLedgers home">
+        <svg class="logo" viewBox="0 0 64 64" aria-hidden="true">
+          <defs>
+            <linearGradient id="lg1" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+              <stop stop-color="#9B82FF"/><stop offset="1" stop-color="#6D4AFF"/>
+            </linearGradient>
+          </defs>
+          <path d="M15 14 L23 20 M49 14 L41 20" stroke="url(#lg1)" stroke-width="4.4" stroke-linecap="round"/>
+          <path d="M16 29 C16 18 22 13 32 13 C42 13 48 18 48 29 V39 C48 48 41 54 32 54 C23 54 16 48 16 39 Z" fill="none" stroke="url(#lg1)" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="25" cy="29" r="6.8" fill="none" stroke="currentColor" stroke-width="3.2"/>
+          <circle cx="39" cy="29" r="6.8" fill="none" stroke="currentColor" stroke-width="3.2"/>
+          <circle cx="25" cy="29" r="2.1" fill="currentColor"/>
+          <circle cx="39" cy="29" r="2.1" fill="currentColor"/>
+          <path d="M32 35 L29.4 38.6 L32 41.8 L34.6 38.6 Z" fill="#9B82FF"/>
+          <line x1="26" y1="47" x2="38" y2="47" stroke="#7C5CFF" stroke-width="2.2"/>
+          <line x1="26" y1="50.5" x2="38" y2="50.5" stroke="#7C5CFF" stroke-width="2.2"/>
+        </svg>
+        <span>White<b>Ledgers</b></span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#route">Who it's for</a>
+        <a href="#services">Services</a>
+        <a href="#how">How it works</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="btn btn-violet nav-cta" type="button" data-open="contact">Book a call</button>
+        <button class="nav-burger" id="navBurger" aria-label="Open menu" aria-expanded="false" aria-controls="navOverlay">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+  <div class="nav-overlay" id="navOverlay" hidden>
+    <nav aria-label="Mobile">
+      <a href="#route">Who it's for</a>
+      <a href="#services">Services</a>
+      <a href="#how">How it works</a>
+      <a href="#proof">The delivery</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#faq">FAQ</a>
+      <button class="btn btn-violet" type="button" data-open="contact">Book a call</button>
+    </nav>
+  </div>
+
+  <main id="main">
+    <!-- ═══════════ HERO · scroll-scrub reconciliation (clip 1 stand-in) ═══════════ -->
+    <section class="hero" id="top" aria-label="Intro">
+      <div class="hero-sticky">
+        <canvas id="heroCanvas" aria-hidden="true"></canvas>
+
+        <div class="hero-copy">
+          <p class="eyebrow">AI-augmented · CA-led · White-label</p>
+          <h1 class="hero-h1">Your books.<br>Closed by <em>morning.</em></h1>
+          <p class="hero-lead">WhiteLedgers is the silent back office for US CPA firms, UK accounting practices and Dubai businesses. Raw feeds go in. Review-ready files come out — under your brand, checked by a Chartered Accountant, in your time zone.</p>
+          <div class="hero-ctas">
+            <button class="btn btn-violet btn-lg" type="button" data-open="contact">Book a call</button>
+            <button class="link-quiet" type="button" data-open="walkthrough">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M10 8.5l6 3.5-6 3.5z"/></svg>
+              Watch the 2-min walkthrough
+            </button>
+          </div>
+        </div>
+
+        <!-- the clean deliverable the chaos assembles into -->
+        <div class="hero-dash" id="heroDash" aria-hidden="true">
+          <div class="dash-card dash-pl">
+            <header><span>Profit &amp; Loss</span><span class="dash-tag">MAR · FINAL</span></header>
+            <svg class="dash-graph" viewBox="0 0 260 64" aria-hidden="true">
+              <path class="graph-area" d="M0 54 L28 50 L56 44 L84 46 L112 38 L140 33 L168 26 L196 22 L224 14 L252 8 L252 64 L0 64 Z"/>
+              <path class="graph-line" d="M0 54 L28 50 L56 44 L84 46 L112 38 L140 33 L168 26 L196 22 L224 14 L252 8"/>
+              <circle class="graph-dot" cx="252" cy="8" r="4"/>
+            </svg>
+            <ul>
+              <li><span>Revenue</span><b>128,400.00</b></li>
+              <li><span>Cost of sales</span><b>(41,210.00)</b></li>
+              <li><span>Operating expenses</span><b>(32,845.00)</b></li>
+              <li class="dash-total"><span>Net income</span><b>54,345.00</b></li>
+            </ul>
+          </div>
+          <div class="dash-card dash-bs">
+            <header><span>Balance Sheet</span><span class="dash-tag dash-tag-ok">RECONCILED</span></header>
+            <ul>
+              <li><span>Total assets</span><b>412,908.22</b></li>
+              <li><span>Liabilities + equity</span><b>412,908.22</b></li>
+              <li class="dash-total dash-zero"><span>Unmatched</span><b>0.00</b></li>
+            </ul>
+            <p class="dash-foot">10-point QC passed · delivered 6:42 AM</p>
+          </div>
+        </div>
+
+        <div class="hero-cue" aria-hidden="true"><span></span>Scroll to reconcile</div>
+      </div>
+    </section>
+
+    <!-- ═══════════ TRUST STRIP ═══════════ -->
+    <div class="sheet">
+      <section class="trust" aria-label="Credentials">
+        <div class="wrap trust-row">
+          <p class="trust-label">Held to the standards you answer to</p>
+          <ul role="list">
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8-7 10-4-2-7-5.5-7-10V6l7-3z"/><path d="M9 12l2 2 4-5"/></svg>QuickBooks Online ProAdvisor</li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.5 2.5L16 9.5"/></svg>Xero Advisor Certified</li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M8 15V9m4 6v-4m4 4V8"/></svg>Chartered Accountant — ICAI</li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M5 20c.8-3.6 3.6-5.5 7-5.5s6.2 1.9 7 5.5"/></svg>ACCA Member</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- ═══════════ US / UK SPLIT ROUTE ═══════════ -->
+      <section class="route" id="route">
+        <div class="wrap">
+          <p class="eyebrow">Three markets. One standard.</p>
+          <h2 class="h2">Where does your firm practice?</h2>
+          <div class="route-grid">
+            <a class="route-card" href="#services" data-market="us">
+              <span class="route-flag" aria-hidden="true">US</span>
+              <h3>I run a US CPA firm</h3>
+              <p>QuickBooks-first. Aligned to IRS Pub 4557. Your EST morning is our working evening — files land before you log in.</p>
+              <span class="route-go">See US services <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6l6 6-6 6"/></svg></span>
+            </a>
+            <a class="route-card" href="#services" data-market="uk">
+              <span class="route-flag" aria-hidden="true">UK</span>
+              <h3>I run a UK accounting practice</h3>
+              <p>Xero-first and MTD-ready. UK GDPR with a DPA on every engagement. Built for UK accounting practices of every size.</p>
+              <span class="route-go">See UK services <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6l6 6-6 6"/></svg></span>
+            </a>
+            <a class="route-card" href="#services" data-market="ae">
+              <span class="route-flag" aria-hidden="true">AE</span>
+              <h3>I run a Dubai / UAE business</h3>
+              <p>IFRS-aligned books, records ready for 9% Corporate Tax and 5% VAT filings, FTA-compliant documentation. Gulf hours are our hours.</p>
+              <span class="route-go">See UAE services <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6l6 6-6 6"/></svg></span>
+            </a>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- ═══════════ SERVICES · per-market showcase (3D canvas bg) ═══════════ -->
+    <section class="services" id="services" aria-label="Services by market">
+      <canvas id="servicesCanvas" aria-hidden="true"></canvas>
+      <div class="wrap services-inner">
+        <p class="eyebrow eyebrow-light">What we run for you</p>
+        <h2 class="h2 h2-light">Services built for your jurisdiction.</h2>
+        <p class="section-lead section-lead-light">Choose your market. Every service comes back review-ready, under your brand, with a documented 10-point QC — and a boundary we never cross.</p>
+
+        <div class="svc-tabs" role="tablist" aria-label="Market">
+          <button class="svc-tab is-active" id="svctab-us" role="tab" aria-selected="true" aria-controls="svcpanel-us" data-market="us">US CPA firms</button>
+          <button class="svc-tab" id="svctab-uk" role="tab" aria-selected="false" aria-controls="svcpanel-uk" data-market="uk">UK practices</button>
+          <button class="svc-tab" id="svctab-ae" role="tab" aria-selected="false" aria-controls="svcpanel-ae" data-market="ae">UAE · Dubai</button>
+        </div>
+
+        <!-- US -->
+        <div class="svc-panel" id="svcpanel-us" role="tabpanel" aria-labelledby="svctab-us">
+          <div class="svc-grid">
+            <article class="svc-card"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v14H4zM4 9h16M9 9v10"/></svg><h3>Full-cycle bookkeeping</h3><p>Journals, ledgers and chart of accounts kept current in your QuickBooks — as if your firm did it in-house.</p></article>
+            <article class="svc-card"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="16" rx="2"/><path d="M4 9h16M8 3v4M16 3v4M9 15l2 2 4-4"/></svg><h3>Month-end close</h3><p>Reconciliations, accruals and prepayments to a trial balance ready for your review by deadline.</p></article>
+            <article class="svc-card"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 13l4 4L19 7M12 3v3M4.5 6.5l2 2M19.5 6.5l-2 2"/></svg><h3>QuickBooks cleanup &amp; catch-up</h3><p>Messy or backlogged books brought current — re-categorised, reconciled, and tidied to a clean chart of accounts.</p></article>
+            <article class="svc-card"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h7l4 4v14H7zM14 3v4h4M10 13h5M10 16h5"/></svg><h3>Tax workpaper preparation</h3><p>Organised, cross-referenced workpapers for 1040, 1120, 1120-S and 1065 review — prep and support only.</p></article>
+            <article class="svc-card"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2zM9 8h6M9 12h6"/></svg><h3>1099 preparation support</h3><p>Vendor tracking through the year and year-end 1099 preparation, ready for your filing.</p></article>
+            <article class="svc-card"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h13l-3-3M20 16H7l3 3"/></svg><h3>AP/AR &amp; payroll journals</h3><p>Invoice processing, vendor and customer aging, and payroll journal entries posted and reconciled.</p></article>
+          </div>
+          <div class="svc-meta">
+            <div class="svc-meta-block svc-stack">
+              <h4>Software we work in</h4>
+              <ul role="list"><li>QuickBooks Online</li><li>QuickBooks Desktop</li><li>Bill.com</li><li>Gusto</li><li>ADP</li><li>Dext</li><li>TaxDome</li><li>Karbon</li></ul>
+            </div>
+            <div class="svc-meta-block">
+              <h4>Compliance</h4>
+              <p>Handling aligned to <b>IRS Publication 4557</b>. Accountant-role access with MFA. A written information security plan (WISP) is available on request.</p>
+            </div>
+            <div class="svc-meta-block svc-boundary">
+              <h4>The boundary</h4>
+              <p>We never use a PTIN/EFIN, sign or e-file returns, or represent clients before the IRS. Your CPA stays the agent of record.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- UK -->
+        <div class="svc-panel" id="svcpanel-uk" role="tabpanel" aria-labelledby="svctab-uk" hidden>
+          <div class="svc-grid">
+            <article class="svc-card"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v14H4zM4 9h16M9 9v10"/></svg><h3>Xero bookkeeping</h3><p>Full-cycle, MTD-aware bookkeeping kept current in your Xero, delivered under your practice's brand.</p></article>
+            <article class="svc-card"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19V5M4 19h16M8 16v-4M12 16V8M16 16v-6"/></svg><h3>Monthly management accounts</h3><p>Reporting packs for your SME clients with commentary and KPIs — ready to present.</p></article>
+            <article class="svc-card"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 15l8-8M9 9h.01M15 15h.01"/></svg><h3>VAT return preparation</h3><p>Computations and workings, MTD-compliant, cross-referenced and ready for your review and submission.</p></article>
+            <article class="svc-card"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h7l4 4v14H7zM14 3v4h4M10 13h5M10 16h5"/></svg><h3>Year-end workpapers</h3><p>Cross-referenced files that make statutory accounts preparation straightforward for your reviewer.</p></article>
+            <article class="svc-card"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21h18M6 21V9l6-4 6 4v12M10 21v-5h4v5"/></svg><h3>CIS processing</h3><p>Construction Industry Scheme deductions, records and returns preparation for your construction clients.</p></article>
+            <article class="svc-card"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 13l4 4L19 7M12 3v3M4.5 6.5l2 2M19.5 6.5l-2 2"/></svg><h3>Cleanup &amp; catch-up</h3><p>Backlogs cleared and the chart of accounts tidied — historic books brought current for filing.</p></article>
+          </div>
+          <div class="svc-meta">
+            <div class="svc-meta-block svc-stack">
+              <h4>Software we work in</h4>
+              <ul role="list"><li>Xero</li><li>Sage</li><li>FreshBooks</li><li>Dext</li><li>Hubdoc</li><li>BrightPay</li><li>TaxDome</li><li>Karbon</li></ul>
+            </div>
+            <div class="svc-meta-block">
+              <h4>Compliance</h4>
+              <p>Handling under <b>UK GDPR &amp; the Data Protection Act 2018</b>, with a DPA on every engagement and MFA-only access to your systems.</p>
+            </div>
+            <div class="svc-meta-block svc-boundary">
+              <h4>The boundary</h4>
+              <p>We never submit to HMRC as agent or sign statutory accounts. Your practice reviews, signs and files everything.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- UAE -->
+        <div class="svc-panel" id="svcpanel-ae" role="tabpanel" aria-labelledby="svctab-ae" hidden>
+          <div class="svc-grid">
+            <article class="svc-card"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v14H4zM4 9h16M9 9v10"/></svg><h3>IFRS bookkeeping</h3><p>Full-cycle, cloud-based bookkeeping to IFRS — clean, audit-ready records from day one.</p></article>
+            <article class="svc-card"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 15l8-8M9 9h.01M15 15h.01"/></svg><h3>VAT return preparation</h3><p>5% VAT computations and FTA-compliant workings, cross-referenced and ready for filing by your agent.</p></article>
+            <article class="svc-card"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18M7 7h7a3 3 0 010 6H8a3 3 0 000 6h8"/></svg><h3>Corporate Tax support</h3><p>9% Corporate Tax computations and supporting documentation, structured for review and submission.</p></article>
+            <article class="svc-card"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19V5M4 19h16M8 16v-4M12 16V8M16 16v-6"/></svg><h3>Management accounts</h3><p>Monthly reporting packs with KPIs for owners and boards — the numbers behind the decisions.</p></article>
+            <article class="svc-card"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h13l-3-3M20 16H7l3 3"/></svg><h3>Accounts payable &amp; receivable</h3><p>Invoice processing, vendor and customer aging, and cash-position clarity, week to week.</p></article>
+            <article class="svc-card"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 13l4 4L19 7M12 3v3M4.5 6.5l2 2M19.5 6.5l-2 2"/></svg><h3>Cleanup &amp; VAT catch-up</h3><p>Historic records brought current and reconciled — ready for VAT and Corporate Tax filings.</p></article>
+          </div>
+          <div class="svc-meta">
+            <div class="svc-meta-block svc-stack">
+              <h4>Software we work in</h4>
+              <ul role="list"><li>Zoho Books</li><li>Xero</li><li>QuickBooks</li><li>Tally</li><li>Dext</li></ul>
+            </div>
+            <div class="svc-meta-block">
+              <h4>Compliance</h4>
+              <p>Records kept <b>IFRS-aligned</b> and structured for FTA filings, with MFA-only access to your accounting systems.</p>
+            </div>
+            <div class="svc-meta-block svc-boundary">
+              <h4>The boundary</h4>
+              <p>We never file with the FTA as a registered tax agent. Your registered agent or auditor reviews and files.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════ PINNED FEATURES over ledger clip (clip 2 stand-in) ═══════════ -->
+    <section class="how" id="how" aria-label="How it works">
+      <div class="how-sticky">
+        <canvas id="signalCanvas" aria-hidden="true"></canvas>
+        <div class="wrap how-inner">
+          <p class="eyebrow eyebrow-light">The night shift, engineered</p>
+          <div class="how-steps">
+            <article class="how-step" data-step="0">
+              <h3>Reconcile</h3>
+              <p>Every feed matched to the penny. AI categorises 95% of transactions; the anomalies get caught and resolved by a human accountant.</p>
+            </article>
+            <article class="how-step" data-step="1">
+              <h3>Review</h3>
+              <p>A second set of qualified eyes on every file. A Chartered Accountant signs off a 10-point QC checklist before anything reaches you.</p>
+            </article>
+            <article class="how-step" data-step="2">
+              <h3>Deliver</h3>
+              <p>Review-ready books in your QuickBooks or Xero by morning — documented, cross-referenced, and wearing your brand, not ours.</p>
+            </article>
+          </div>
+          <div class="how-progress" aria-hidden="true"><span></span><span></span><span></span></div>
+        </div>
+      </div>
+    </section>
+
+    <div class="sheet sheet-flat">
+      <!-- ═══════════ METRICS ═══════════ -->
+      <section class="metrics" aria-label="Key numbers">
+        <div class="wrap metrics-grid">
+          <div class="metric"><span class="metric-num"><b class="count" data-count="95">0</b>%</span><p>categorisation accuracy before a human ever looks</p></div>
+          <div class="metric"><span class="metric-num"><b class="count" data-count="3">0</b><i>-day</i></span><p>business-day turnaround on a standard client file</p></div>
+          <div class="metric"><span class="metric-num"><b class="count" data-count="60">0</b>%</span><p>below the fully-loaded cost of a domestic hire</p></div>
+          <div class="metric"><span class="metric-num"><b class="count" data-count="10">0</b><i>-pt</i></span><p>documented QC checklist on every single file</p></div>
+        </div>
+      </section>
+
+      <!-- ═══════════ FIVE PILLARS ═══════════ -->
+      <section class="pillars" aria-label="Why WhiteLedgers">
+        <div class="wrap">
+          <ul class="pillar-row" role="list">
+            <li><b>Founder-Led</b><span>a CA answers for every file, personally</span></li>
+            <li><b>AI-Augmented</b><span>machines sort, accountants judge</span></li>
+            <li><b>Documented QC</b><span>a checklist ships with the work</span></li>
+            <li><b>You-Price Pilot</b><span>first file at a fee you decide</span></li>
+            <li><b>Unlimited CA Access</b><span>chat the accountant, not a ticket queue</span></li>
+            <li><b>White-Label</b><span>your clients only ever see you</span></li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- ═══════════ DIRECT LINE · unlimited CA access ═══════════ -->
+      <section class="access" id="access" aria-label="Direct access to your Chartered Accountant">
+        <div class="wrap access-grid">
+          <div class="access-copy">
+            <p class="eyebrow">No ticket queues. No account managers.</p>
+            <h2 class="h2">Chat with your Chartered Accountant. As often as you like.</h2>
+            <p class="section-lead">Every engagement comes with a direct line to the CA who actually signs your QC — not a support inbox.</p>
+            <ul class="access-points" role="list">
+              <li><b>Unlimited conversations</b> — during the engagement <em>and after delivery</em>. Question three weeks later? Same person, same thread.</li>
+              <li><b>Your time zone, not ours</b> — we schedule around EST, GMT and GST working days. Files move overnight; conversations happen in your hours.</li>
+              <li><b>Same-day answers</b> — async-first with same-business-day response, and a call whenever a thread deserves one.</li>
+            </ul>
+            <div class="tz-chips" aria-label="Working-hour overlap">
+              <span><b>New York</b> 8–11 AM EST</span>
+              <span><b>London</b> 1–5 PM GMT</span>
+              <span><b>Dubai</b> 9 AM–6 PM GST</span>
+            </div>
+          </div>
+          <div class="chat-mock" role="img" aria-label="Example chat with the Chartered Accountant">
+            <div class="chat-head">
+              <span class="chat-avatar">SA</span>
+              <div><b>Swati · Chartered Accountant</b><i>online · replies same day</i></div>
+            </div>
+            <div class="chat-body">
+              <p class="msg msg-them">Morning! March close is in your QBO — QC attached. One flag: the $5,000 Zelle on the 14th. Owner draw or vendor payment?</p>
+              <p class="msg msg-you">That's a vendor — new landscaper. Invoice coming.</p>
+              <p class="msg msg-them">Perfect, reclassed to COGS → subcontractors and noted in the query log. TB still ties to 0.00. ✓</p>
+              <p class="msg msg-you">You're a lifesaver. Can we talk 1099 prep Thursday?</p>
+              <p class="msg msg-them">Booked for 9:30 AM <b>your time</b>. Calendar invite sent 📅</p>
+            </div>
+            <div class="chat-foot"><span></span>Unlimited · during &amp; after every engagement</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ═══════════ PRODUCT PROOF (clip 3 mood: the calm) ═══════════ -->
+      <section class="proof" id="proof">
+        <div class="wrap">
+          <p class="eyebrow">What lands in your inbox</p>
+          <h2 class="h2">A month-end close you can forward without opening.</h2>
+          <p class="section-lead">Every delivery arrives in your software with the workings attached — categorised, reconciled, documented, and QC-signed.</p>
+
+          <div class="browser" role="img" aria-label="Example month-end delivery inside a bookkeeping dashboard">
+            <div class="browser-bar">
+              <span class="browser-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+              <span class="browser-url">app.quickbooks.com — Green Valley Landscaping · Month-end close · March</span>
+            </div>
+            <div class="browser-body">
+              <div class="browser-main">
+                <div class="bm-head">
+                  <div><h4>March close — final</h4><p>Delivered 6:42 AM EST · review-ready</p></div>
+                  <span class="bm-badge">✓ Reconciled to 0.00</span>
+                </div>
+                <table class="bm-table">
+                  <thead><tr><th>Account</th><th>Cleared</th><th>Balance</th><th></th></tr></thead>
+                  <tbody>
+                    <tr><td>Checking ·· 4821</td><td class="mono">214 txns</td><td class="mono">38,412.90</td><td class="ok">✓</td></tr>
+                    <tr><td>Savings ·· 1177</td><td class="mono">12 txns</td><td class="mono">85,000.00</td><td class="ok">✓</td></tr>
+                    <tr><td>AmEx ·· 3009</td><td class="mono">186 txns</td><td class="mono">(11,286.44)</td><td class="ok">✓</td></tr>
+                    <tr><td>Stripe clearing</td><td class="mono">308 txns</td><td class="mono">0.00</td><td class="ok">✓</td></tr>
+                    <tr><td>Payroll journals</td><td class="mono">6 entries</td><td class="mono">posted</td><td class="ok">✓</td></tr>
+                  </tbody>
+                </table>
+              </div>
+              <aside class="browser-side">
+                <h5>10-point QC checklist</h5>
+                <ul role="list">
+                  <li>Bank recs tie to statements</li>
+                  <li>All feeds categorised</li>
+                  <li>Suspense cleared to zero</li>
+                  <li>AR / AP aging reviewed</li>
+                  <li>Payroll journals posted</li>
+                  <li>Accruals &amp; prepayments</li>
+                  <li>Fixed assets &amp; depreciation</li>
+                  <li>Sales tax / VAT control tied</li>
+                  <li>P&amp;L variance scan vs. prior</li>
+                  <li>CA sign-off recorded</li>
+                </ul>
+                <p class="side-foot">Query log: 3 items — none blocking</p>
+              </aside>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ═══════════ INTEGRATIONS · the software stack ═══════════ -->
+      <section class="stack" aria-label="Software we work in">
+        <div class="wrap">
+          <p class="eyebrow center">Fluent in your stack</p>
+          <h2 class="h2 center">We work inside the tools you already run.</h2>
+          <p class="section-lead center">Accountant-role access to your subscription — your data never leaves your systems, and there's nothing new for your clients to learn.</p>
+        </div>
+        <div class="marquee" aria-hidden="true">
+          <div class="marquee-row">
+            <div class="marquee-track">
+              <span>QuickBooks Online</span><span>Xero</span><span>Sage</span><span>Zoho Books</span><span>Tally</span><span>QuickBooks Desktop</span><span>FreshBooks</span><span>Bill.com</span>
+              <span>QuickBooks Online</span><span>Xero</span><span>Sage</span><span>Zoho Books</span><span>Tally</span><span>QuickBooks Desktop</span><span>FreshBooks</span><span>Bill.com</span>
+            </div>
+          </div>
+          <div class="marquee-row" data-dir="rev">
+            <div class="marquee-track">
+              <span>Dext</span><span>Hubdoc</span><span>Gusto</span><span>ADP</span><span>BrightPay</span><span>TaxDome</span><span>Karbon</span><span>Slack</span><span>Microsoft Teams</span>
+              <span>Dext</span><span>Hubdoc</span><span>Gusto</span><span>ADP</span><span>BrightPay</span><span>TaxDome</span><span>Karbon</span><span>Slack</span><span>Microsoft Teams</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ═══════════ DO / DON'T COMPLIANCE ═══════════ -->
+      <section class="scope" aria-label="What we do and don't do">
+        <div class="wrap">
+          <p class="eyebrow">Deliberate boundaries</p>
+          <h2 class="h2">We prepare. You sign. Always.</h2>
+          <div class="scope-grid">
+            <div class="scope-col scope-do">
+              <h3>What we do</h3>
+              <ul role="list">
+                <li>Full-cycle bookkeeping &amp; clean-ups</li>
+                <li>Month-end close &amp; reconciliations</li>
+                <li>Tax workpapers, cross-referenced for your review</li>
+                <li>UK management accounts &amp; VAT return prep</li>
+                <li>AP/AR, payroll journals, 1099 prep support</li>
+                <li>NDA-first, MFA-only, encrypted handling</li>
+              </ul>
+            </div>
+            <div class="scope-col scope-dont">
+              <h3>What we never do</h3>
+              <ul role="list">
+                <li>Sign or file tax returns — no PTIN/EFIN use</li>
+                <li>E-file or submit to HMRC as agent</li>
+                <li>Audit, attest, or issue opinions</li>
+                <li>Represent your clients before the IRS or HMRC</li>
+                <li>Contact your clients, ever</li>
+                <li>Hold your data on local machines</li>
+              </ul>
+            </div>
+          </div>
+          <p class="scope-note">You remain the agent of record. Your licensed CPA/CA reviews, signs, and files everything.</p>
+        </div>
+      </section>
+
+      <!-- ═══════════ SECURITY · process, not theater ═══════════ -->
+      <section class="security" id="security" aria-label="Data security and privacy">
+        <div class="wrap">
+          <p class="eyebrow">Data security &amp; privacy</p>
+          <h2 class="h2">Security that's process, not theater.</h2>
+          <p class="section-lead">No tool ever sits between you and your data. We work inside <em>your</em> systems, under <em>your</em> audit trail — so the strongest controls are the ones that cost nothing and hide nothing.</p>
+          <div class="sec-grid">
+            <div class="sec-item">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8-7 10-4-2-7-5.5-7-10V6l7-3z"/></svg>
+              <h3>NDA before anything</h3><p>A signed NDA precedes any access, every time. Confidentiality is contractual and survives the engagement.</p>
+            </div>
+            <div class="sec-item">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="10" width="16" height="10" rx="2"/><path d="M8 10V7a4 4 0 018 0v3"/></svg>
+              <h3>MFA on every login</h3><p>Multi-factor authentication on all accounts we touch — no shared passwords, no exceptions.</p>
+            </div>
+            <div class="sec-item">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M5 20c.8-3.6 3.6-5.5 7-5.5s6.2 1.9 7 5.5"/></svg>
+              <h3>Least-privilege access</h3><p>Accountant-role logins only — never owner or admin credentials. You grant exactly what the work needs.</p>
+            </div>
+            <div class="sec-item">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M8 6h9a1 1 0 011 1v9M6 8v9a1 1 0 001 1h9"/></svg>
+              <h3>Nothing stored locally</h3><p>The work happens inside your QuickBooks, Xero or Zoho. No downloads to local machines, no copies to manage.</p>
+            </div>
+            <div class="sec-item">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 12l2 2 4-5"/><circle cx="12" cy="12" r="9"/></svg>
+              <h3>Your audit trail sees us</h3><p>Every action is logged by your own software's activity history — verify what we did, line by line, any time.</p>
+            </div>
+            <div class="sec-item">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M9 12h6m-3-3v6"/></svg>
+              <h3>Access ends with the work</h3><p>Credentials are revoked the day an engagement closes — and you can revoke them yourself at any moment. A DPA is available for UK GDPR engagements.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ═══════════ PRICING ═══════════ -->
+      <section class="pricing" id="pricing">
+        <div class="wrap">
+          <p class="eyebrow">Flat. Monthly. Per client file.</p>
+          <h2 class="h2">Pricing that survives your own margin review.</h2>
+          <div class="cur-toggle" role="group" aria-label="Currency">
+            <button class="cur-btn is-active" data-cur="usd" aria-pressed="true">USD $</button>
+            <button class="cur-btn" data-cur="gbp" aria-pressed="false">GBP £</button>
+            <button class="cur-btn" data-cur="aed" aria-pressed="false">AED د.إ</button>
+          </div>
+          <div class="tier-grid">
+            <article class="tier">
+              <h3>Starter</h3>
+              <p class="tier-price"><b data-usd="$250" data-gbp="£200" data-aed="AED 920">$250</b>/file/mo</p>
+              <p class="tier-desc">A single steady file, done properly.</p>
+              <ul role="list">
+                <li>Full-cycle bookkeeping, up to 2 accounts</li>
+                <li>Monthly close, bank recs &amp; suspense to zero</li>
+                <li>10-point QC on every delivery</li>
+                <li><b>Unlimited CA chat</b> — during &amp; after</li>
+                <li>Onboarding &amp; software setup included</li>
+              </ul>
+              <button class="btn btn-ghost" type="button" data-open="contact">Start with a pilot</button>
+            </article>
+            <article class="tier tier-hot">
+              <p class="tier-flag">Most firms start here</p>
+              <h3>Growth</h3>
+              <p class="tier-price"><b data-usd="$450" data-gbp="£350" data-aed="AED 1,650">$450</b>/file/mo</p>
+              <p class="tier-desc">Higher-volume files with reporting.</p>
+              <ul role="list">
+                <li>Everything in Starter, up to 5 accounts</li>
+                <li>Management reports, KPIs &amp; commentary</li>
+                <li>Tax / VAT workpaper preparation</li>
+                <li>Priority turnaround + dedicated senior reviewer</li>
+                <li><b>One catch-up month included</b> at onboarding</li>
+                <li>Quarterly 30-min advisory call with the CA</li>
+              </ul>
+              <button class="btn btn-violet" type="button" data-open="contact">Start with a pilot</button>
+            </article>
+            <article class="tier">
+              <h3>Scale</h3>
+              <p class="tier-price"><b data-usd="$650" data-gbp="£500" data-aed="AED 2,390">$650</b>/file/mo</p>
+              <p class="tier-desc">Complex files, CFO-grade support.</p>
+              <ul role="list">
+                <li>Everything in Growth — unlimited accounts</li>
+                <li>AP/AR, payroll journals &amp; multi-entity</li>
+                <li>Consolidations &amp; same-week catch-ups</li>
+                <li>Monthly reporting pack, board-ready</li>
+                <li>Direct CA hotline, same-day escalation</li>
+              </ul>
+              <button class="btn btn-ghost" type="button" data-open="contact">Start with a pilot</button>
+            </article>
+          </div>
+          <p class="pricing-foot">No setup fees. No client minimums. Month-to-month — cancel anytime. Volume rates from 5+ files.</p>
+          <div class="compare" role="note">
+            <p><b>Where this sits in the market:</b> white-label desks typically run <b>$300–$800 per client/month</b> — many with 5-client minimums and per-call charges. Retail services like Bench and Pilot start at <b>$299–$499/month</b> in <em>their</em> software, with no CA review and no white-label. WhiteLedgers works inside <em>your</em> stack, with CA sign-off, unlimited access and no minimums — from $250.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ═══════════ FOUNDER ═══════════ -->
+      <section class="founder" aria-label="Founder">
+        <div class="wrap founder-grid">
+          <div class="founder-photo">
+            <img src="./assets/founder.jpg" alt="Swati Ahuja, Chartered Accountant and founder of WhiteLedgers" loading="lazy">
+            <span class="founder-ring" aria-hidden="true"></span>
+            <span class="founder-creds" aria-hidden="true">CA (ICAI) · ACCA</span>
+          </div>
+          <div class="founder-copy">
+            <p class="eyebrow">Founder-led, by design</p>
+            <h2 class="h2">"I've reviewed the offshore work that burned you. I built the opposite."</h2>
+            <p>I'm <b>Swati Ahuja</b> — a Chartered Accountant (ICAI) and ACCA, with years spent across US, UK and UAE engagements. I've seen what firms actually receive from typical offshore desks: files with no documentation, no consistency, and no one accountable — work partners had to redo at midnight.</p>
+            <p>So the rules here are simple: I personally review the QC on every founding-cohort client's files. Every delivery carries a documented checklist and a query log. You can message me as often as you like — during the engagement and after it. And you start with a pilot on one real file, <b>at a fee you decide</b> — because trust is earned on your books, not on a sales call.</p>
+            <p class="founder-sign">Swati Ahuja · Chartered Accountant (ICAI) · ACCA · Founder, WhiteLedgers</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ═══════════ FAQ · US/UK tabs ═══════════ -->
+      <section class="faq" id="faq">
+        <div class="wrap wrap-narrow">
+          <p class="eyebrow">Straight answers</p>
+          <h2 class="h2">The questions partners ask first.</h2>
+          <div class="faq-tabs" role="tablist" aria-label="Market">
+            <button class="faq-tab is-active" id="tab-us" role="tab" aria-selected="true" aria-controls="panel-us">US CPA firms</button>
+            <button class="faq-tab" id="tab-uk" role="tab" aria-selected="false" aria-controls="panel-uk">UK practices</button>
+            <button class="faq-tab" id="tab-ae" role="tab" aria-selected="false" aria-controls="panel-ae">UAE · Dubai</button>
+          </div>
+
+          <div class="faq-panel" id="panel-us" role="tabpanel" aria-labelledby="tab-us">
+            <details open>
+              <summary>We've been burned by offshore bookkeeping before. Why is this different?</summary>
+              <p>Accountability and paperwork. A Chartered Accountant reviews and signs a 10-point QC checklist on every file, every delivery ships with a query log, and you start with a free pilot on one real client file. If the pilot doesn't survive your review, you've lost nothing.</p>
+            </details>
+            <details>
+              <summary>Can you sign or e-file returns?</summary>
+              <p>No — deliberately. We prepare books and workpapers; we never use a PTIN/EFIN, never sign, never e-file, and never represent clients before the IRS. Your CPA stays the agent of record on everything.</p>
+            </details>
+            <details>
+              <summary>How do you protect client data?</summary>
+              <p>NDA before any access. Accountant-role logins with MFA only — never owner credentials. Encrypted transfer, VPN during work sessions, no local storage. Handling is aligned to IRS Pub 4557, and a WISP is available on request.</p>
+            </details>
+            <details>
+              <summary>Does the time zone slow things down?</summary>
+              <p>It's the mechanism that makes "closed by morning" possible. Files you send at 5 PM EST are worked during our day and back before your morning coffee. We overlap your morning for calls and same-day queries.</p>
+            </details>
+            <details>
+              <summary>What does the pilot include, and what does it cost?</summary>
+              <p>One client file, two weeks, no contract — and <b>you decide the fee</b>. Name a number you consider fair for a full month-end close with the QC checklist and query log, judged on your standards, in your QuickBooks. If it doesn't survive your review, walk away.</p>
+            </details>
+          </div>
+
+          <div class="faq-panel" id="panel-uk" role="tabpanel" aria-labelledby="tab-uk" hidden>
+            <details open>
+              <summary>Are you set up for UK practices specifically?</summary>
+              <p>Yes — Xero-first workflows, MTD-aware processes, and UK management accounts with commentary and KPIs. We work afternoon and early-evening UK hours, and support UK practices through year-end crunch.</p>
+            </details>
+            <details>
+              <summary>Can you submit to HMRC or sign statutory accounts?</summary>
+              <p>No. We prepare VAT return workings, year-end files, and management accounts for your review — but we never act as HMRC agent, never submit, and never sign. Your practice signs everything.</p>
+            </details>
+            <details>
+              <summary>How is UK GDPR handled?</summary>
+              <p>A DPA accompanies every engagement. Data handling follows UK GDPR and the Data Protection Act 2018: encrypted transfer, MFA-only access, no local storage, and access revoked the moment an engagement ends.</p>
+            </details>
+            <details>
+              <summary>Which software do you work in?</summary>
+              <p>Xero first, plus QuickBooks, Sage, FreshBooks, Dext, Hubdoc and BrightPay. We work inside your subscriptions with accountant-role access — your data never leaves your stack.</p>
+            </details>
+            <details>
+              <summary>What does the pilot include, and what does it cost?</summary>
+              <p>One client file, two weeks, no contract — and <b>you decide the fee</b>. A full management-accounts pack or month-end close with the 10-point QC checklist, delivered in your Xero, judged on your standards.</p>
+            </details>
+          </div>
+
+          <div class="faq-panel" id="panel-ae" role="tabpanel" aria-labelledby="tab-ae" hidden>
+            <details open>
+              <summary>Do you handle UAE Corporate Tax and VAT?</summary>
+              <p>We prepare the books and workings behind both — IFRS-aligned records, 9% Corporate Tax computations support, and 5% VAT return workings with FTA-compliant documentation. Your registered tax agent or auditor reviews and files; we never submit to the FTA ourselves.</p>
+            </details>
+            <details>
+              <summary>Which software do you support for UAE businesses?</summary>
+              <p>Zoho Books, Xero, QuickBooks and Tally — we work inside your subscription with role-based access. If you're not on cloud software yet, we'll set it up as part of onboarding at no charge.</p>
+            </details>
+            <details>
+              <summary>What about time zones and communication?</summary>
+              <p>Dubai is our easiest overlap — Gulf Standard Time runs alongside our full working day, so you get live responses from morning to evening, plus unlimited chat with the Chartered Accountant during and after any engagement.</p>
+            </details>
+            <details>
+              <summary>How is our data handled?</summary>
+              <p>NDA before any access, MFA-only logins with accountant roles, nothing stored on local machines, and every action visible in your own software's audit trail. Access is revoked the day the engagement ends — or the moment you choose.</p>
+            </details>
+            <details>
+              <summary>What does the pilot include, and what does it cost?</summary>
+              <p>One entity, two weeks, no contract — and <b>you decide the fee</b>. A complete month's books with reconciliations, the 10-point QC checklist and a query log, delivered in your software, in AED if you prefer.</p>
+            </details>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- ═══════════ FINAL CTA over dark clip ═══════════ -->
+    <section class="cta" id="cta">
+      <canvas id="ctaCanvas" aria-hidden="true"></canvas>
+      <div class="wrap cta-inner">
+        <h2 class="cta-h2">One client file. Two weeks.<br><em>You decide the fee.</em> No contract.</h2>
+        <p class="cta-lead">Send us your messiest file and name a fair fee for the pilot month. If the close we return doesn't survive your review, walk away — no contract, no lock-in.</p>
+        <div class="cta-actions">
+          <button class="btn btn-violet btn-lg" type="button" data-open="contact">Book a call</button>
+          <a class="link-quiet link-quiet-light" href="mailto:hello@whiteledgers.com?subject=Pilot%20—%20one%20client%20file&body=Hi%20Swati%2C%0A%0AWe%27d%20like%20to%20run%20a%20pilot.%20Here%27s%20a%20quick%20picture%20of%20the%20file%3A%0A%E2%80%A2%20Software%3A%20%0A%E2%80%A2%20Rough%20transactions%2Fmonth%3A%20%0A%E2%80%A2%20The%20fee%20we%20have%20in%20mind%3A%20%0A%0AThanks!">Email us at hello@whiteledgers.com</a>
+        </div>
+        <p class="cta-foot">US · UK · UAE — Dubai · NDA before any access · your clients never know we exist</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- ═══════════ FOOTER ═══════════ -->
+  <footer class="footer">
+    <div class="wrap footer-grid">
+      <div>
+        <p class="wordmark wordmark-light">
+          <svg class="logo" viewBox="0 0 64 64" aria-hidden="true">
+            <defs>
+              <linearGradient id="lg2" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#9B82FF"/><stop offset="1" stop-color="#6D4AFF"/>
+              </linearGradient>
+            </defs>
+            <path d="M15 14 L23 20 M49 14 L41 20" stroke="url(#lg2)" stroke-width="4.4" stroke-linecap="round"/>
+            <path d="M16 29 C16 18 22 13 32 13 C42 13 48 18 48 29 V39 C48 48 41 54 32 54 C23 54 16 48 16 39 Z" fill="none" stroke="url(#lg2)" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="25" cy="29" r="6.8" fill="none" stroke="#fff" stroke-width="3.2"/>
+            <circle cx="39" cy="29" r="6.8" fill="none" stroke="#fff" stroke-width="3.2"/>
+            <circle cx="25" cy="29" r="2.1" fill="#fff"/>
+            <circle cx="39" cy="29" r="2.1" fill="#fff"/>
+            <path d="M32 35 L29.4 38.6 L32 41.8 L34.6 38.6 Z" fill="#9B82FF"/>
+            <line x1="26" y1="47" x2="38" y2="47" stroke="#7C5CFF" stroke-width="2.2"/>
+            <line x1="26" y1="50.5" x2="38" y2="50.5" stroke="#7C5CFF" stroke-width="2.2"/>
+          </svg>
+          <span>White<b>Ledgers</b></span>
+        </p>
+        <p class="footer-tag">The silent back office for accounting firms and growing businesses. Your books, your brand, our night shift. Serving US · UK · UAE.</p>
+      </div>
+      <div class="footer-links">
+        <a href="./privacy.html">Privacy</a>
+        <a href="./terms.html">Terms</a>
+        <a href="#security">Security</a>
+        <a href="mailto:hello@whiteledgers.com">hello@whiteledgers.com</a>
+      </div>
+    </div>
+    <div class="wrap footer-fine">
+      <p>© <span id="year">2026</span> WhiteLedgers Partners — a brand of SAC Strategic Partners. WhiteLedgers provides bookkeeping preparation and back-office support to accounting professionals and businesses. We do not sign or file tax returns, e-file, perform audit or attest engagements, act as an HMRC agent, or act as an FTA-registered tax agent. The engaging firm's licensed CPA/CA — or your registered tax agent — reviews, signs and files all work.</p>
+    </div>
+  </footer>
+
+  <!-- ═══════════ CONTACT MODAL · what "Book a call" does ═══════════ -->
+  <div class="modal" id="contactModal" hidden role="dialog" aria-modal="true" aria-labelledby="contactTitle">
+    <div class="modal-scrim" data-close></div>
+    <div class="modal-panel">
+      <button class="modal-x" type="button" data-close aria-label="Close">✕</button>
+      <p class="eyebrow">Book a call</p>
+      <h3 id="contactTitle">Talk to the Chartered Accountant — not a sales rep.</h3>
+      <p class="modal-lead">Pick a channel. Either way you'll be speaking directly with Swati, and either way the first step is a 30-minute conversation about one client file.</p>
+      <div class="contact-opts">
+        <a class="contact-opt" href="https://wa.me/919319401172?text=Hi%20Swati%20—%20I%27d%20like%20to%20book%20a%20call%20about%20a%20pilot%20file." rel="noopener" target="_blank">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 00-7.8 13.5L3 21l4.7-1.2A9 9 0 1012 3z"/><path d="M8.8 9.2c.3 2.4 3.6 5.4 6 6l1.4-1.4-2-1.2-1 .7c-.8-.4-2-1.6-2.4-2.4l.7-1-1.2-2z"/></svg>
+          <b>WhatsApp us</b>
+          <span>Opens a chat to +91 93194 01172 with a prefilled intro. We reply the same business day and schedule the call in your time zone.</span>
+        </a>
+        <a class="contact-opt" href="mailto:hello@whiteledgers.com?subject=Book%20a%20call%20—%20pilot%20file&body=Hi%20Swati%2C%0A%0AWe%27d%20like%20to%20book%20a%2030-minute%20call.%0A%E2%80%A2%20Firm%20%2F%20business%3A%20%0A%E2%80%A2%20Country%3A%20US%20%2F%20UK%20%2F%20UAE%0A%E2%80%A2%20Best%20times%20(your%20time%20zone)%3A%20%0A%0AThanks!">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+          <b>Email us</b>
+          <span>Opens a prefilled email to hello@whiteledgers.com. You'll get a reply within one business day with 2–3 call slots in your hours.</span>
+        </a>
+      </div>
+      <p class="modal-fine">On the call: 30 minutes, no pressure — scope one file, agree the pilot fee (your number), and sign the NDA before any access.</p>
+    </div>
+  </div>
+
+  <!-- ═══════════ WALKTHROUGH MODAL · 2-min scripted player ═══════════ -->
+  <div class="modal" id="walkthroughModal" hidden role="dialog" aria-modal="true" aria-labelledby="wtTitle">
+    <div class="modal-scrim" data-close></div>
+    <div class="modal-panel modal-panel-wide">
+      <button class="modal-x" type="button" data-close aria-label="Close">✕</button>
+      <p class="eyebrow" id="wtTitle">The 2-minute walkthrough</p>
+      <div class="wt-stage">
+        <canvas id="wtCanvas"></canvas>
+        <button class="wt-big-play" id="wtBigPlay" type="button" aria-label="Play walkthrough">
+          <svg viewBox="0 0 24 24"><path d="M9 6.5l9 5.5-9 5.5z"/></svg>
+        </button>
+      </div>
+      <p class="wt-caption" id="wtCaption">From raw feeds to a review-ready close — here's how a file moves through WhiteLedgers.</p>
+      <div class="wt-controls">
+        <button class="wt-play" id="wtPlay" type="button" aria-label="Play or pause">▶</button>
+        <div class="wt-bar" id="wtBar" role="slider" aria-label="Progress" aria-valuemin="0" aria-valuemax="120"><span id="wtFill"></span></div>
+        <span class="wt-time" id="wtTime">0:00 / 2:00</span>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
